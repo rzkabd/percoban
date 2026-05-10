@@ -1,2 +1,4 @@
 # percoban
-tugas
+ini adalah first my repo
+repo untuk tugas
+
